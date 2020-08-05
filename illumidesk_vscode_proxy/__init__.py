@@ -4,6 +4,10 @@ Source mostly obtained from https://github.com/jupyterhub/jupyter-vscode-proxy/
 License: BSD-3-Clause - Jupyter Team
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import shutil
 
